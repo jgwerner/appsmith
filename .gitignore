@@ -1,8 +1,8 @@
 .DS_Store
 .idea
 *.iml
-.env
-.vscode/*
 
 # test coverage
 coverage-summary.json
+config.bat
+node_modules
